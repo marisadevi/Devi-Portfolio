@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#dffaf7" />
+  <meta name="description" content="M. Devi — B.Tech Computer Science and Engineering student at NSRIT. Explore my portfolio, projects, and connect with me." />
+  <title>M. Devi | Developer Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--ink:#123c40;--muted:#587477;--aqua:#65dcd0;--mint:#c8f6ee;--deep:#087e83;--paper:#f5fffd;--line:rgba(18,60,64,.12);--shadow:0 22px 60px rgba(20,113,112,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.6;overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;z-index:-1;border-radius:50%;filter:blur(2px);pointer-events:none}
+    body:before{width:440px;height:440px;right:-180px;top:70px;background:radial-gradient(circle,#baf4e9 0,rgba(186,244,233,0)70%)}
+    body:after{width:420px;height:420px;left:-220px;bottom:-150px;background:radial-gradient(circle,#d5f8f4 0,rgba(213,248,244,0)70%)}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 1.35rem Manrope,sans-serif;letter-spacing:-1px}.brand span{color:var(--deep)}
+    .navlinks{display:flex;align-items:center;gap:30px;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--deep)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:999px;background:var(--deep);color:white;font-weight:700;font-size:.9rem;box-shadow:0 8px 22px rgba(8,126,131,.18);transition:.2s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-3px);background:#066c71}.menu{display:none;border:0;background:white;border-radius:12px;padding:10px;color:var(--ink);font-size:1.2rem}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px;padding:60px 0 90px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #b8eae2;background:#effefa;border-radius:30px;color:#087e83;font-size:.78rem;font-weight:700;letter-spacing:.04em}
+    .dot{width:8px;height:8px;border-radius:50%;background:#22b9a9;box-shadow:0 0 0 4px #d6f8f1}
+    h1,h2,h3,p{margin-top:0}h1{font:800 clamp(3.1rem,7vw,5.6rem)/1.04 Manrope,sans-serif;letter-spacing:-.075em;margin:25px 0 20px}
+    h1 em{font-style:normal;color:var(--deep);position:relative}h1 em:after{content:"";position:absolute;left:0;bottom:1px;width:100%;height:10px;background:#a7eee3;z-index:-1;border-radius:10px;transform:rotate(-2deg)}
+    .hero-copy{max-width:550px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn.secondary{background:white;color:var(--deep);border:1px solid #b9e8e1;box-shadow:none}.btn.secondary:hover{background:#e9fbf7}
+    .socials{display:flex;gap:18px;margin-top:32px;color:var(--muted);font-size:.88rem;font-weight:600}.socials a:hover{color:var(--deep)}
+    .visual{position:relative;display:grid;place-items:center;min-height:440px}
+    .orb{position:absolute;width:360px;height:360px;border-radius:48% 52% 60% 40%/45% 43% 57% 55%;background:linear-gradient(145deg,#bdf7ed,#5dd5ca 65%,#20aaa9);box-shadow:inset -20px -25px 50px rgba(0,111,117,.12),0 30px 70px rgba(37,174,164,.2);transform:rotate(-13deg)}
+    .orb:before,.orb:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.3)}.orb:before{width:80px;height:80px;top:28px;right:45px}.orb:after{width:28px;height:28px;bottom:45px;left:50px}
+    .profile-card{position:relative;width:min(330px,85%);padding:30px 28px;background:rgba(255,255,255,.78);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:28px;box-shadow:var(--shadow);text-align:center;transform:rotate(3deg)}
+    .avatar{width:100px;height:100px;margin:0 auto 17px;display:grid;place-items:center;border-radius:28px;background:linear-gradient(135deg,#e3fffa,#7de2d7);color:#087e83;font:800 2rem Manrope,sans-serif}
+    .profile-card h3{font:800 1.35rem Manrope;margin-bottom:4px}.profile-card p{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+    .mini-tags{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}.mini-tags span{background:#eafbf7;color:#087e83;padding:6px 10px;border-radius:20px;font-size:.72rem;font-weight:700}
+    .spark{position:absolute;color:#078f8d;font-size:2rem}.spark.one{top:35px;right:25px}.spark.two{bottom:45px;left:15px;font-size:1.5rem}
+    section{padding:82px 0}.section-head{margin-bottom:35px}.kicker{color:var(--deep);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.section-head h2{font:800 clamp(2rem,4vw,3rem)/1.15 Manrope,sans-serif;letter-spacing:-.05em;margin:10px 0}.section-head p{color:var(--muted);max-width:600px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}.panel{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 12px 35px rgba(24,103,102,.05)}
+    .about-text{color:var(--muted);font-size:1rem}.info-list{display:grid;gap:16px}.info{display:flex;gap:13px;align-items:flex-start}.info-icon{width:39px;height:39px;flex:0 0 39px;display:grid;place-items:center;border-radius:13px;background:#e6faf5;color:var(--deep);font-weight:800}.info small{display:block;color:#789093;font-size:.75rem}.info strong{font-size:.92rem;overflow-wrap:anywhere}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{padding:23px;border:1px solid var(--line);border-radius:20px;background:white}.skill .symbol{font-size:1.5rem;margin-bottom:13px}.skill h3{font:700 1rem Manrope;margin-bottom:5px}.skill p{color:var(--muted);font-size:.85rem;margin:0}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{border:1px solid var(--line);background:white;border-radius:23px;overflow:hidden;transition:.25s}.project:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.project-art{height:155px;display:grid;place-items:center;background:linear-gradient(135deg,#d8fbf4,#91e8dc);font-size:3.2rem}.project:nth-child(2) .project-art{background:linear-gradient(135deg,#e0f7f9,#9bdce5)}
+    .project-body{padding:23px}.project-body h3{font:800 1.15rem Manrope;margin-bottom:8px}.project-body p{color:var(--muted);font-size:.88rem;margin-bottom:15px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chips span{font-size:.7rem;font-weight:700;color:#087e83;background:#eafaf6;padding:5px 9px;border-radius:20px}
+    .contact{background:linear-gradient(135deg,#d8fbf4,#b5f0e8);border:1px solid #b4e9e1;border-radius:30px;padding:45px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font:800 clamp(1.8rem,4vw,2.7rem) Manrope;letter-spacing:-.05em;margin:8px 0}.contact p{color:#416e70;margin:0}.contact .btn{white-space:nowrap}
+    footer{padding:30px 0 40px;color:#718b8c;font-size:.82rem;display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}.nav{height:70px}.menu{display:block}.navlinks{display:none;position:absolute;top:65px;left:16px;right:16px;padding:18px;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);flex-direction:column;gap:16px;z-index:5}.navlinks.open{display:flex}.nav-cta{display:none}.hero{grid-template-columns:1fr;gap:10px;padding:55px 0 65px;text-align:center;min-height:auto}.hero-copy{margin:auto}.hero-actions,.socials{justify-content:center}.visual{min-height:390px}.orb{width:300px;height:300px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:1fr}section{padding:62px 0}.contact{padding:30px;align-items:flex-start;flex-direction:column}footer{flex-direction:column;text-align:center}}
+    @media(max-width:420px){h1{font-size:3.15rem}.skills-grid{grid-template-columns:1fr}.visual{min-height:350px}.orb{width:270px;height:270px}.profile-card{padding:24px 18px}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">M<span>.</span>Devi</a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navlinks" id="navLinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+  </header>
+
+  <main>
+    <section class="wrap hero" id="home">
+      <div class="reveal">
+        <div class="eyebrow"><span class="dot"></span> COMPUTER SCIENCE STUDENT</div>
+        <h1>Hi, I'm<br><em>M. Devi.</em></h1>
+        <p class="hero-copy">A curious B.Tech CSE student at NSRIT, exploring technology, building my skills, and turning ideas into meaningful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn secondary" href="mailto:marisadevi2007@gmail.com">Contact me</a>
+        </div>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/marisa-devi-73151a438" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/marisadevi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:marisadevi2007@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="visual reveal" aria-label="Aqua portfolio illustration">
+        <div class="orb"></div><span class="spark one">✦</span><span class="spark two">✧</span>
+        <div class="profile-card">
+          <div class="avatar">MD</div>
+          <h3>M. Devi</h3>
+          <p>B.Tech · Computer Science & Engineering</p>
+          <div class="mini-tags"><span>Curious mind</span><span>Always learning</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="kicker">A little about me</span><h2>Learning today.<br>Building for tomorrow.</h2><p>I'm at the beginning of my developer journey, and I believe every small project is a chance to learn something new.</p></div>
+        <div class="about-grid">
+          <div class="panel reveal"><p class="about-text">I'm M. Devi, a Computer Science and Engineering student at NSRIT. I'm interested in understanding how technology works and gradually developing the skills to create useful, user-friendly solutions. This portfolio is a space to share my learning journey, experiments, and future projects.</p><p class="about-text" style="margin-bottom:0">My current focus: strengthening programming fundamentals, practising problem-solving, and learning to build for the web.</p></div>
+          <div class="panel info-list reveal">
+            <div class="info"><div class="info-icon">⌂</div><div><small>DEGREE</small><strong>B.Tech – Computer Science & Engineering</strong></div></div>
+            <div class="info"><div class="info-icon">◎</div><div><small>COLLEGE</small><strong>NSRIT</strong></div></div>
+            <div class="info"><div class="info-icon">@</div><div><small>EMAIL</small><strong>marisadevi2007@gmail.com</strong></div></div>
+            <div class="info"><div class="info-icon">↗</div><div><small>GITHUB</small><strong><a href="https://github.com/marisadevi" target="_blank" rel="noopener noreferrer">github.com/marisadevi</a></strong></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="kicker">What I'm growing</span><h2>My learning toolkit</h2><p>A snapshot of the areas I'm exploring. Update these cards as your skills grow.</p></div>
+        <div class="skills-grid">
+          <article class="skill reveal"><div class="symbol">⌘</div><h3>Programming</h3><p>Building a strong foundation in programming concepts.</p></article>
+          <article class="skill reveal"><div class="symbol">◇</div><h3>Problem Solving</h3><p>Learning to break problems into clear, logical steps.</p></article>
+          <article class="skill reveal"><div class="symbol">⌁</div><h3>Web Development</h3><p>Exploring how websites are designed and built.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><span class="kicker">Selected work</span><h2>Projects & experiments</h2><p>Replace the sample descriptions and links below with your real project details when they're ready.</p></div>
+        <div class="project-grid">
+          <article class="project reveal"><div class="project-art">📚</div><div class="project-body"><h3>Book Bank Management System</h3><p>A student project concept for organising book records and making book-related information easier to manage.</p><div class="chips"><span>Student Project</span><span>Database Concepts</span></div></div></article>
+          <article class="project reveal"><div class="project-art">✦</div><div class="project-body"><h3>Event Management & Registration</h3><p>A project focused on making event information and participant registration easier to organise.</p><div class="chips"><span>Internship Project</span><span>Web Concepts</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact reveal"><div><span class="kicker">Have an idea?</span><h2>Let's make something useful.</h2><p>I'm open to learning, collaborating, and connecting with fellow tech enthusiasts.</p></div><a class="btn" href="mailto:marisadevi2007@gmail.com">Say hello ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> M. Devi. Made with curiosity & a splash of aqua.</span><a href="#home">Back to top ↑</a></footer>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const navLinks=document.getElementById('navLinks');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.textContent=open?'✕':'☰';});
+    navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
